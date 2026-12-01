@@ -186,15 +186,7 @@
 
 .hero__button {
   margin-top: 23px;
-  border-radius: 20px;
   border: 3px solid var(--accent-color);
-  width: 377px;
-  height: 106px;
-  font-weight: 400;
-  font-size: 22px;
-  line-height: 159%;
-  text-align: center;
-  color: var(--main-color);
 }
 
 @media (width <= 1600px) {
@@ -238,10 +230,7 @@
 
 .hero__button--accent {
   padding-left: 35px;
-  font-weight: 700;
-  border: 1px solid var(--accent-color);
   text-align: start;
-  color: var(--bg-color);
 }
 
 @media (width <= 1600px) {

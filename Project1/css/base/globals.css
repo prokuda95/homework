@@ -10,9 +10,10 @@
   min-height: 200vh;
   background-color: var(--bg-color);
   overflow-x: hidden;
+  overflow-y: hidden;
 }
 
-.page__body--no-scroll {
+.page--no-scroll {
   overflow-y: hidden;
 }
 
@@ -25,6 +26,7 @@
   content: "";
   position: absolute;
   z-index: var(--layer-negative);
+  -webkit-filter: blur(120px);
   filter: blur(120px);
   background-color: rgba(43, 103, 43, 0.4);
 }
@@ -50,6 +52,5 @@
   font-weight: 400;
   font-size: 25px;
   line-height: 158%;
-  text-align: center;
   color: var(--main-color);
 }
