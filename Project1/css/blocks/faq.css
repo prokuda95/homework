@@ -1,0 +1,251 @@
+.faq {
+  margin-bottom: 185px;
+}
+
+@media (width <= 1200px) {
+  .faq {
+    margin-bottom: 180px;
+  }
+}
+
+@media (width <= 992px) {
+  .faq {
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 768px) {
+  .faq {
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 576px) {
+  .faq {
+    margin-bottom: 70px;
+  }
+}
+
+.faq__container {
+  display: flex;
+  gap: 35px;
+}
+
+@media (width <= 1200px) {
+  .faq__container {
+    gap: 35px;
+  }
+}
+
+@media (width <= 992px) {
+  .faq__container {
+    flex-direction: column;
+    gap: 35px;
+  }
+}
+
+.faq__text {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  max-width: 500px;
+  min-width: 100px;
+  width: 100%;
+  gap: 21px;
+}
+
+@media (width <= 992px) {
+  .faq__text {
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    gap: 25px;
+  }
+}
+
+.faq__title {
+  /* min-width 375px, max-width 1920px */
+  font-size: clamp(25px, 0.88rem + 2.91vw, 70px);
+}
+
+.faq__description {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(14px, 0.759rem + 0.67vw, 22px);
+}
+
+.faq__button {
+  padding: 35px 55px;
+  margin-top: auto;
+}
+
+@media (width <= 1400px) {
+  .faq__button {
+    padding: 25px 35px;
+    font-size: 20px;
+  }
+}
+
+@media (width <= 1200px) {
+  .faq__button {
+    padding: 25px 20px;
+    font-size: 18px;
+  }
+}
+
+@media (width <= 768px) {
+  .faq__button {
+    padding: 20px 15px;
+    font-size: 16px;
+  }
+}
+
+@media (width <= 576px) {
+  .faq__button {
+    padding: 20px 15px;
+    font-size: 12px;
+    border-radius: 4px;
+  }
+}
+
+.faq__questions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+  padding-block: 30px;
+}
+
+@media (width <= 1200px) {
+  .faq__questions {
+    gap: 50px;
+  }
+}
+
+@media (width <= 768px) {
+  .faq__questions {
+    gap: 40px;
+  }
+}
+
+@media (width <= 576px) {
+  .faq__questions {
+    gap: 35px;
+  }
+}
+
+.faq__details:hover {
+  .faq__summary::before {
+    background: url(../../images/faq/selected-question-img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+}
+
+.faq__details[open] {
+  .faq__summary::after {
+    background: url(../../images/faq/selected-arrow-down.png);
+    transform: rotate(180deg) translateY(-7px);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+}
+
+.faq__summary {
+  display: flex;
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(16px, 0.357rem + 1.79vw, 40px);
+  list-style: none;
+}
+
+.faq__summary::before {
+  content: "";
+  display: inline-block;
+  background: url(../../images/faq/question-img.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 48px;
+  height: 48px;
+  transform: translateY(7px);
+  transition: background var(--transition-time);
+  padding-right: 120px;
+  flex-shrink: 0;
+}
+
+.faq__summary::after {
+  content: "";
+  display: inline-block;
+  margin-left: auto;
+  background: url(../../images/faq/arrow-down-img.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 48px;
+  height: 48px;
+  transform: translateY(7px);
+  transition:
+    background,
+    transform var(--transition-time);
+  flex-shrink: 0;
+}
+
+@media (width <= 1400px) {
+  .faq__summary::before {
+    width: 38px;
+    height: 38px;
+    transform: translateY(5px);
+    padding-right: 80px;
+  }
+
+  .faq__summary::after {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (width <= 1200px) {
+  .faq__summary::before {
+    padding-right: 50px;
+    transform: translateY(0);
+  }
+}
+
+@media (width <= 768px) {
+  .faq__summary::before {
+    width: 25px;
+    height: 25px;
+  }
+
+  .faq__summary::after {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+.faq__answer {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(12px, 0.482rem + 0.74vw, 22px);
+  padding: 20px 45px 0 122px;
+}
+
+@media (width <= 1400px) {
+  .faq__answer {
+    padding: 20px 45px 0 83px;
+  }
+}
+
+@media (width <= 1200px) {
+  .faq__answer {
+    padding: 20px 45px 0 50px;
+  }
+}
+
+@media (width <= 768px) {
+  .faq__answer {
+    padding: 10px 45px 0 50px;
+  }
+}
+
+@media (width <= 576px) {
+  .faq__answer {
+    padding: 20px 45px 0 50px;
+  }
+}

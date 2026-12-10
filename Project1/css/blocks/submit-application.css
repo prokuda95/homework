@@ -1,0 +1,251 @@
+.submit-application {
+  margin-bottom: 138px;
+}
+
+@media (width <= 768px) {
+  .submit-application {
+    margin-bottom: 100px;
+  }
+}
+
+.submit-application__title {
+  text-align: center;
+  /* min-width 375px, max-width 1920px */
+  font-size: clamp(25px, 0.88rem + 2.91vw, 70px);
+  margin-bottom: 73px;
+}
+
+@media (width <= 768px) {
+  .submit-application__title {
+    margin-bottom: 23px;
+  }
+}
+
+.submit-application__cards {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  margin-bottom: 142px;
+}
+
+@media (width <= 1400px) {
+  .submit-application__cards {
+    gap: 40px;
+    margin-bottom: 120px;
+  }
+}
+
+@media (width <= 992px) {
+  .submit-application__cards {
+    gap: 25px;
+    margin-bottom: 100px;
+  }
+}
+
+@media (width <= 768px) {
+  .submit-application__cards {
+    flex-direction: column;
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 576px) {
+  .submit-application__cards {
+    margin-bottom: 60px;
+  }
+}
+
+.submit-application__card {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (width <= 992px) {
+  .submit-application__card {
+    gap: 25px;
+  }
+}
+
+@media (width <= 768px) {
+  .submit-application__card {
+    max-width: 100%;
+  }
+}
+
+.submit-application__div-img {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+@media (width <= 1400px) {
+  .submit-application__div-img {
+    gap: 10px;
+  }
+}
+
+.submit-application__div-img::after {
+  content: "";
+  display: inline-block;
+  background: url(../../images/submit-application/submit-arrow-right-img.png)
+    no-repeat center / cover;
+  height: 20px;
+  width: 300px;
+}
+
+@media (width <= 1600px) {
+  .submit-application__div-img::after {
+    height: 7px;
+    width: 230px;
+  }
+}
+
+@media (width <= 1200px) {
+  .submit-application__div-img::after {
+    width: 180px;
+  }
+}
+
+@media (width <= 992px) {
+  .submit-application__div-img::after {
+    width: 125px;
+  }
+}
+
+@media (width <= 768px) {
+  .submit-application__div-img::after {
+    display: none;
+  }
+}
+
+.submit-application__div-img.no-arrow::after {
+  display: none;
+}
+
+.submit-application__card-img {
+  max-width: 151px;
+}
+
+@media (width <= 1400px) {
+  .submit-application__card-img {
+    max-width: 120px;
+  }
+}
+
+@media (width <= 1200px) {
+  .submit-application__card-img {
+    max-width: 100px;
+  }
+}
+
+@media (width <= 992px) {
+  .submit-application__card-img {
+    max-width: 80px;
+  }
+}
+
+@media (width <= 768px) {
+  .submit-application__card-img {
+    max-width: 70px;
+  }
+}
+
+@media (width <= 576px) {
+  .submit-application__card-img {
+    max-width: 60px;
+  }
+}
+
+.submit-application__card-title {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(18px, 0.848rem + 1.12vw, 35px);
+  line-height: 130%;
+  max-width: 440px;
+}
+
+@media (width <= 768px) {
+  .submit-application__card-title {
+    max-width: 100%;
+  }
+}
+
+.submit-application__card-description {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(14px, 0.661rem + 0.6vw, 22px);
+  max-width: 340px;
+}
+
+@media (width <= 768px) {
+  .submit-application__card-description {
+    max-width: 100%;
+  }
+}
+
+.submit-application__form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.submit-application__form-input {
+  color: var(--main-color);
+  border: 4px solid rgba(255, 255, 255, 0.29);
+  background-color: var(--shadow-color);
+  padding-left: 30px;
+  border-radius: 20px;
+  height: 106px;
+  font-weight: 300;
+  line-height: 159%;
+}
+
+@media (width <= 1400px) {
+  .submit-application__form-input {
+    height: 90px;
+  }
+}
+
+@media (width <= 992px) {
+  .submit-application__form-input {
+    height: 60px;
+    border-radius: 15px;
+    border: 3px solid rgba(255, 255, 255, 0.29);
+    padding-left: 15px;
+  }
+}
+
+@media (width <= 768px) {
+  .submit-application__form-input {
+    height: 50px;
+  }
+}
+
+.submit-application__form-input::placeholder {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(8px, 0.661rem + 0.6vw, 22px);
+  color: var(--main-color);
+}
+
+.submit-application__form-button {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(14px, 0.661rem + 0.6vw, 22px);
+}
+
+@media (width <= 992px) {
+  .submit-application__form-button {
+    border-radius: 15px;
+  }
+}
+
+@media (width <= 948px) and (width > 728px) {
+  .submit-application__form-button {
+    grid-column: 2;
+  }
+}
+
+@media (width <= 576px) {
+  .submit-application__form-button {
+    border-radius: 8px;
+  }
+}

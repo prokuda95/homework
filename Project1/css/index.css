@@ -6,6 +6,7 @@
 
 /* blocks */
 @import "./blocks/main-button.css";
+@import "./blocks/logo.css";
 @import "./blocks/header.css";
 @import "./blocks/nav.css";
 @import "./blocks/controls.css";
@@ -19,3 +20,6 @@
 @import "./blocks/grid-advantages.css";
 @import "./blocks/get-briefcase.css";
 @import "./blocks/invest-phone.css";
+@import "./blocks/faq.css";
+@import "./blocks/submit-application.css";
+@import "./blocks/footer.css";

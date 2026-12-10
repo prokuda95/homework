@@ -1,10 +1,10 @@
-@media (width >= 992px) {
+@media (width >= 1052px) {
   .burger {
     display: none;
   }
 }
 
-@media (width < 992px) {
+@media (width < 1052px) {
   .burger {
     position: relative;
     display: flex;
@@ -48,7 +48,7 @@
   }
 }
 
-@media (width < 992px) {
+@media (width < 1052px) {
   .burger__elements {
     position: fixed;
     align-items: start;

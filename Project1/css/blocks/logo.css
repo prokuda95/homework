@@ -1,0 +1,51 @@
+.logo {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo-icon {
+  width: 52px;
+  height: 66px;
+}
+
+.icon-text {
+  text-transform: uppercase;
+}
+
+@media (width >= 1280px) {
+  .icon-text {
+    margin-top: 15px;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 119%;
+    letter-spacing: 0.03em;
+    color: var(--main-color);
+  }
+}
+
+@media (width < 1280px) {
+  .icon-text {
+    margin-top: 19px;
+    font-family: var(--fourth-family);
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 89%;
+    letter-spacing: 0.03em;
+    color: var(--main-color);
+  }
+}
+
+@media (width < 576px) {
+  .icon-text {
+    font-size: 14px;
+  }
+
+  .logo-icon {
+    width: 32px;
+    height: 46px;
+    margin-top: 7px;
+  }
+}

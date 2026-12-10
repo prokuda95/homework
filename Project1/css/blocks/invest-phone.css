@@ -2,6 +2,36 @@
   margin-bottom: 281px;
 }
 
+@media (width <= 1400px) {
+  .invest-phone {
+    margin-bottom: 250px;
+  }
+}
+
+@media (width <= 1200px) {
+  .invest-phone {
+    margin-bottom: 180px;
+  }
+}
+
+@media (width <= 992px) {
+  .invest-phone {
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 768px) {
+  .invest-phone {
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 576px) {
+  .invest-phone {
+    margin-bottom: 70px;
+  }
+}
+
 .invest-phone__header,
 .invest-phone__footer {
   display: flex;
@@ -77,20 +107,6 @@
   }
 }
 
-@media (width <= 768px) {
-  .invest-phone__header-text,
-  .invest-phone__footer-text {
-    max-width: 400px;
-  }
-}
-
-@media (width <= 576px) {
-  .invest-phone__header-text,
-  .invest-phone__footer-text {
-    max-width: 350px;
-  }
-}
-
 .invest-phone__header-title,
 .invest-phone__footer-title {
   /* min-width 375px, max-width 1920px */
@@ -121,7 +137,7 @@
   flex-shrink: 0;
 }
 
-.decor::before {
+.invest-phone__div-img::before {
   width: 100%;
   height: 100%;
   background-color: rgba(43, 103, 43, 0.2);
@@ -139,27 +155,34 @@
 
 @media (width <= 1200px) {
   .invest-phone__footer-buttons {
-    display: flex;
     gap: 5px;
   }
 }
 
 @media (width <= 992px) {
   .invest-phone__footer-buttons {
-    display: flex;
     justify-content: center;
     gap: 10px;
     margin-bottom: 15px;
   }
 }
 
+@media (width <= 576px) {
+  .invest-phone__footer-buttons {
+    gap: 5px;
+  }
+}
+
 .invest-phone__footer-button {
+  display: flex;
+  /* min-width 1200px, max-width 1920px */
+  font-size: clamp(12px, 0.333rem + 0.56vw, 16px);
+  gap: 8px;
   position: relative;
   color: var(--main-color);
   border: 2px solid rgba(255, 255, 255, 0.6);
   border-radius: 35px;
-  width: 245px;
-  height: 70px;
+  padding: 20px 25px;
   transition: opacity var(--transition-time);
 }
 
@@ -169,65 +192,41 @@
 
 @media (width <= 1400px) {
   .invest-phone__footer-button {
-    width: 200px;
-    height: 70px;
-    font-size: 14px;
+    padding: 17px 13px;
   }
 }
 
 @media (width <= 1200px) {
   .invest-phone__footer-button {
-    width: 165px;
-    height: 50px;
-    font-size: 12px;
-  }
-}
-
-@media (width <= 992px) {
-  .invest-phone__footer-button {
-    width: 165px;
-    height: 50px;
+    padding: 15px 8px;
   }
 }
 
 @media (width <= 576px) {
   .invest-phone__footer-button {
-    width: 160px;
-    height: 40px;
-  }
-}
-
-.invest-phone__footer-button--android {
-  padding-left: 25px;
-}
-
-@media (width <= 576px) {
-  .invest-phone__footer-button--android {
-    padding-left: 22px;
+    padding: 12px 4px;
+    gap: 5px;
   }
 }
 
 .invest-phone__footer-button--ios::before {
   content: "";
-  position: absolute;
+  display: block;
   background: url(../../images/invest-phone/ios-img.png);
   width: 20px;
   height: 20px;
-  top: 34%;
-  left: 10%;
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
+  transform: translateY(-1px);
 }
 
 .invest-phone__footer-button--android::before {
   content: "";
-  position: absolute;
+  display: block;
   background: url(../../images/invest-phone/android-img.png);
   width: 20px;
   height: 20px;
-  top: 35%;
-  left: 8%;
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -238,7 +237,6 @@
   .invest-phone__footer-button--android::before {
     width: 15px;
     height: 15px;
-    top: 38%;
   }
 }
 
@@ -247,8 +245,6 @@
   .invest-phone__footer-button--android::before {
     width: 13px;
     height: 13px;
-    top: 35%;
-    left: 8%;
   }
 }
 
@@ -257,6 +253,6 @@
   .invest-phone__footer-button--android::before {
     width: 10px;
     height: 10px;
-    top: 36%;
+    transform: translateY(2px);
   }
 }

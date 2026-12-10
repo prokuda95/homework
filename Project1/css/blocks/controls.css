@@ -1,7 +1,12 @@
 @media (width >= 1280px) {
   .controls__button {
-    width: 113px;
-    height: 60px;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .controls__button--accent {
+    padding: 17px 45px;
     border-radius: 20px;
     font-size: 18px;
   }
@@ -9,49 +14,63 @@
 
 @media (width < 1280px) {
   .controls__button {
+    padding: 12px 22px;
     border-radius: 15px;
-    width: 88px;
-    height: 50px;
+    font-size: 16px;
+  }
+
+  .controls__button--accent {
+    padding: 15px 23px;
+    border-radius: 15px;
     font-size: 16px;
   }
 }
 
-@media (width < 576px) {
+@media (width < 1052px) {
   .controls__button {
+    padding: 10px 20px;
     border-radius: 12px;
-    width: 60px;
-    height: 36px;
     font-size: 12px;
   }
-}
 
-@media (width >= 1280px) {
-  .controls__button--accent {
-    width: 234px;
-    height: 66px;
-    border-radius: 20px;
-    font-size: 18px;
-  }
-}
-
-@media (width < 1280px) {
-  .controls__button--accent {
-    border-radius: 15px;
-    width: 148px;
-    height: 56px;
-    font-size: 16px;
-  }
-}
-
-@media (width < 576px) {
   .controls__button--accent {
     font-weight: 500;
+    padding: 12px 20px;
     border-radius: 12px;
-    width: 100px;
-    height: 40px;
     font-size: 12px;
     box-shadow:
       inset 0 -2px 0 0 #8f4119,
       0 3px 35px -3px rgba(226, 128, 72, 0.76);
+  }
+}
+
+@media (width < 576px) {
+  .controls__button {
+    padding: 5px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+  }
+
+  .controls__button--accent {
+    font-weight: 500;
+    padding: 7px 17px;
+    border-radius: 8px;
+    font-size: 12px;
+    box-shadow:
+      inset 0 -2px 0 0 #8f4119,
+      0 3px 35px -3px rgba(226, 128, 72, 0.76);
+  }
+}
+
+@media (width < 500px) {
+  .controls__button {
+    transform: translateX(15px);
+    padding: 4px 4px;
+    font-size: 11px;
+  }
+
+  .controls__button--accent {
+    font-weight: 500;
+    padding: 5px 4px;
   }
 }

@@ -4,11 +4,11 @@
   border: 2px solid var(--accent-color);
   transition: background var(--transition-time);
   border-radius: 20px;
-  width: 376px;
-  height: 106px;
+  padding: 15px 25px;
   font-size: 22px;
   line-height: 159%;
   text-align: center;
+  white-space: nowrap;
 }
 
 .main-button:hover {
@@ -29,13 +29,13 @@
   );
   transition: opacity 0.3s ease;
   border-radius: 20px;
-  width: 376px;
-  height: 106px;
+  padding: 15px 25px;
   font-weight: 700;
   font-size: 22px;
   line-height: 159%;
   text-align: center;
   color: #000;
+  white-space: nowrap;
 }
 
 .main-button-accent:hover {
