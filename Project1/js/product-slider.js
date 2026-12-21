@@ -1,5 +1,5 @@
 export const productSlider = () => {
-  const roulette = document.querySelector(".get-catalog__roulette");
+  const roulette = document.querySelector(".catalog__roulette");
   if (!roulette) return;
 
   const slider = roulette.querySelector(".js-slider");

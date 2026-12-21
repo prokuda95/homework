@@ -1,0 +1,352 @@
+.briefcase {
+  margin-bottom: 246px;
+}
+
+@media (width <= 1400px) {
+  .briefcase {
+    margin-bottom: 200px;
+  }
+}
+
+@media (width <= 1200px) {
+  .briefcase {
+    margin-bottom: 150px;
+  }
+}
+
+@media (width <= 992px) {
+  .briefcase {
+    margin-bottom: 100px;
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase {
+    margin-bottom: 70px;
+  }
+}
+
+.briefcase__header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 100px;
+  margin-bottom: 213px;
+}
+
+@media (width <= 1400px) {
+  .briefcase__header {
+    gap: 70px;
+    margin-bottom: 153px;
+  }
+}
+
+@media (width <= 1200px) {
+  .briefcase__header {
+    gap: 50px;
+  }
+}
+
+@media (width <= 992px) {
+  .briefcase__header {
+    flex-direction: column;
+    gap: 90px;
+    margin-bottom: 110px;
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase__header {
+    gap: 50px;
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 576px) {
+  .briefcase__header {
+    gap: 40px;
+  }
+}
+
+.briefcase__header-profit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  min-width: 375px;
+  min-height: 400px;
+  padding-top: 100px;
+}
+
+@media (width <= 992px) {
+  .briefcase__header-profit {
+    padding-top: 60px;
+  }
+}
+
+.briefcase__header-arc {
+  position: absolute;
+  top: -20%;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: var(--layer-negative);
+}
+
+.briefcase__header-name {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(18px, 0.804rem + 0.89vw, 30px);
+}
+
+.briefcase__header-percent {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(23px, 0.313rem + 3.13vw, 65px);
+  margin-bottom: 8px;
+}
+
+.briefcase__header-risk {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(14px, 0.768rem + 0.3vw, 18px);
+  line-height: 126%;
+  align-content: center;
+  border-radius: 35px;
+  width: 172px;
+  height: 32px;
+  background: linear-gradient(
+    92.66deg,
+    rgba(66, 89, 74, 0.4) 7.9%,
+    rgba(101, 204, 125, 0.22) 101.2%
+  );
+  color: #c5c5c5;
+  margin-bottom: 30px;
+}
+
+@media (width <= 768px) {
+  .briefcase__header-risk {
+    margin-bottom: 20px;
+  }
+}
+
+.briefcase__header-slider {
+  margin-bottom: 30px;
+  width: 460px;
+  height: 60px;
+}
+
+@media (width <= 1400px) {
+  .briefcase__header-slider {
+    width: 370px;
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase__header-slider {
+    width: 300px;
+    margin-bottom: 20px;
+  }
+}
+
+.briefcase__header-form {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  align-content: center;
+  gap: 20px;
+  transform: translateX(-16px);
+}
+
+@media (width <= 1400px) {
+  .briefcase__header-form {
+    transform: translateX(0);
+  }
+}
+
+@media (width <= 992px) {
+  .briefcase__header-form {
+    transform: translateX(-10px);
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase__header-form {
+    gap: 15px;
+    transform: translateX(10px);
+  }
+}
+
+.briefcase__header-label {
+  display: flex;
+  gap: 32px;
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(18px, 0.5952vw + 0.9107rem, 25px);
+}
+
+@media (width <= 1400px) {
+  .briefcase__header-label {
+    gap: 22px;
+  }
+}
+
+.briefcase__header-radio {
+  appearance: none;
+  transition: opacity var(--transition-time);
+}
+
+.briefcase__header-radio::before {
+  content: "";
+  background: url(../../icons/briefcase/radio-decor-unchecked-icon.svg);
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+@media (width <= 1400px) {
+  .briefcase__header-radio::before {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (width <= 992px) {
+  .briefcase__header-radio::before {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+.briefcase__header-radio:checked {
+  background: url(../../icons/briefcase/radio-decor-checked-icon.svg);
+}
+
+.briefcase__header-radio:hover {
+  opacity: 0.8;
+}
+
+.briefcase__header-briefcase {
+  max-width: 680px;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (width <= 992px) {
+  .briefcase__header-briefcase {
+    text-align: center;
+    align-items: center;
+  }
+}
+
+.briefcase__header-title {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(23px, 0.313rem + 3.13vw, 65px);
+  line-height: 117%;
+}
+
+.briefcase__header-description {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(16px, 0.759rem + 0.67vw, 25px);
+  max-width: 510px;
+  margin-bottom: 32px;
+}
+
+@media (width <= 1400px) {
+  .briefcase__header-description {
+    margin-bottom: 15px;
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase__header-description {
+    margin-bottom: 5px;
+  }
+}
+
+.briefcase__header-button {
+  padding: 35px 80px;
+}
+
+@media (width <= 1600px) {
+  .briefcase__header-button {
+    font-size: 20px;
+    padding: 30px 60px;
+  }
+}
+
+@media (width <= 1200px) {
+  .briefcase__header-button {
+    padding: 30px 50px;
+    font-size: 16px;
+    border-radius: 15px;
+    margin-top: 13px;
+  }
+}
+
+@media (width <= 992px) {
+  .briefcase__header-button {
+    padding: 25px 50px;
+    font-size: 16px;
+    border-radius: 15px;
+    margin-top: 13px;
+  }
+}
+
+@media (width <= 768px) {
+  .briefcase__header-button {
+    padding: 20px 40px;
+    font-size: 14px;
+    border-radius: 15px;
+    margin-top: 5px;
+  }
+}
+
+@media (width <= 576px) {
+  .briefcase__header-button {
+    padding: 15px 30px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-top: 0;
+    border: 1px solid var(--accent-color);
+  }
+}
+
+.briefcase__footer-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.briefcase__stats-item {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  max-width: 465px;
+  align-items: center;
+}
+
+.briefcase__item-accent {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(18px, -0.446rem + 4.02vw, 70px);
+  background: linear-gradient(90.68deg, #65ca7c 1.74%, #4f815c 27.19%);
+  background-clip: text;
+  margin-bottom: 20px;
+}
+
+@media (width <= 992px) {
+  .briefcase__item-accent {
+    margin-bottom: 10px;
+  }
+}
+
+.briefcase__item-description {
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(12px, 0.375rem + 1.04vw, 26px);
+  line-height: 125%;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 310px;
+}

@@ -1,0 +1,237 @@
+.bonus {
+  position: relative;
+  margin-bottom: 235px;
+  text-align: center;
+}
+
+@media (width <= 1400px) {
+  .bonus {
+    margin-bottom: 215px;
+  }
+}
+
+@media (width <= 1200px) {
+  .bonus {
+    margin-bottom: 200px;
+  }
+}
+
+@media (width <= 992px) {
+  .bonus {
+    margin-bottom: 170px;
+  }
+}
+
+@media (width <= 768px) {
+  .bonus {
+    margin-bottom: 130px;
+  }
+}
+
+@media (width <= 576px) {
+  .bonus {
+    margin-bottom: 100px;
+  }
+}
+
+.bonus::before {
+  content: "";
+  background: url(../../images/bonus/gift-decor-left-img.png);
+  width: 100%;
+  height: 100%;
+  transform: scale(3);
+  top: 0;
+  left: 100%;
+  z-index: var(--layer-negative);
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: contain;
+}
+
+.bonus::after {
+  content: "";
+  background: url(../../images/bonus/gift-decor-right-img.png);
+  width: 100%;
+  height: 100%;
+  transform: scale(3);
+  top: 0;
+  right: 100%;
+  z-index: var(--layer-negative);
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: contain;
+}
+
+@media (width <= 1200px) {
+  .bonus::before {
+    left: 95%;
+  }
+
+  .bonus::after {
+    right: 95%;
+  }
+}
+
+@media (width <= 992px) {
+  .bonus::before {
+    transform: scale(2.5);
+    left: 75%;
+  }
+
+  .bonus::after {
+    transform: scale(2.5);
+    right: 75%;
+  }
+}
+
+@media (width <= 768px) {
+  .bonus::before {
+    transform: scale(2);
+    left: 50%;
+  }
+
+  .bonus::after {
+    transform: scale(2);
+    right: 50%;
+  }
+}
+
+@media (width <= 576px) {
+  .bonus::before {
+    transform: scale(1.3);
+    left: 15%;
+  }
+
+  .bonus::after {
+    transform: scale(1.3);
+    right: 15%;
+  }
+}
+
+.bonus__title {
+  position: relative;
+  /* min-width 375px, max-width 1920px */
+  font-size: clamp(25px, 0.88rem + 2.91vw, 70px);
+  margin-bottom: 33px;
+}
+
+.bonus__title::before {
+  content: "";
+  background: url(../../images/bonus/bonus-background-img.png);
+  width: 100%;
+  height: 100%;
+  top: -20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: var(--layer-negative);
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.bonus__under-title {
+  max-width: 640px;
+  /* min-width 576px, max-width 1920px */
+  font-size: clamp(14px, 0.58rem + 0.82vw, 25px);
+  margin: 0 auto 80px;
+}
+
+@media (width <= 1400px) {
+  .bonus__under-title {
+    max-width: 540px;
+  }
+}
+
+@media (width <= 1200px) {
+  .bonus__under-title {
+    margin: 0 auto 60px;
+    max-width: 500px;
+  }
+}
+
+@media (width <= 992px) {
+  .bonus__under-title {
+    margin: 0 auto 50px;
+    max-width: 450px;
+  }
+}
+
+@media (width <= 768px) {
+  .bonus__under-title {
+    max-width: 400px;
+  }
+}
+
+@media (width <= 576px) {
+  .bonus__under-title {
+    max-width: 360px;
+  }
+}
+
+.bonus__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+@media (width <= 992px) {
+  .bonus__buttons {
+    gap: 12px;
+  }
+}
+
+@media (width <= 576px) {
+  .bonus__buttons {
+    gap: 8px;
+  }
+}
+
+.bonus__button {
+  padding: 33px 85px;
+}
+
+@media (width <= 1600px) {
+  .bonus__button {
+    font-size: 20px;
+    padding: 25px 60px;
+  }
+}
+
+@media (width <= 1200px) {
+  .bonus__button {
+    padding: 20px 50px;
+    font-size: 16px;
+    border-radius: 15px;
+    margin-top: 13px;
+  }
+}
+
+@media (width <= 992px) {
+  .bonus__button {
+    font-size: 16px;
+    border-radius: 15px;
+    margin-top: 13px;
+  }
+}
+
+@media (width <= 768px) {
+  .bonus__button {
+    padding: 15px 30px;
+    font-size: 14px;
+    border-radius: 15px;
+    margin-top: 5px;
+  }
+}
+
+@media (width <= 576px) {
+  .bonus__button {
+    padding: 15px 20px;
+    font-size: 10px;
+    border-radius: 4px;
+    margin-top: 0;
+    border: 1px solid var(--accent-color);
+  }
+}
